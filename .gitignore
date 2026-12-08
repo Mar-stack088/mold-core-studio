@@ -1,0 +1,17 @@
+*.exe
+*.dll
+*.pdb
+*.obj
+bin/
+obj/
+*-results.txt
+*.bak.cs
+*.bak-*.cs
+_*probe*
+_*.tmp
+.planning/
+.verification/
+.delivery/
+Thumbs.db
+desktop.ini
+.DS_Store
